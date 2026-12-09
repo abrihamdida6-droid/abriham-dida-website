@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "ABRIHAM DIDA – OFFICIAL WEBSITE",
+  "short_name": "Abriham Dida",
+  "description": "IYESUS DEEBI'EE NI DHUFA! Christian Ministry, Sermons, Books and Bible Study.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0C",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
